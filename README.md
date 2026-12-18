@@ -29,7 +29,6 @@ The first time you run it, your computer will ask for camera access. Click allow
 
 ## Credits
 
-- UI designed in Figma by Cassidy Cui
 - Inspired by purikura booths, mysketchbooth.com, bearbooth.app, and meibooth.com
 - Some frame patterns and sticker images were sourced from Pinterest
 
